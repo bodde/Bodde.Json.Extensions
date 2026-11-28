@@ -1,11 +1,20 @@
 # Bodde.Json.Extensions
 
+[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg)](https://github.com/bodde/Bodde.Json.Extensions/blob/main/LICENSE)
 [![.NET Standard](https://img.shields.io/badge/.NET%20Standard-2.0-512BD4)](https://dotnet.microsoft.com/platform/dotnet-standard)
 [![.NET](https://github.com/bodde/Bodde.Json.Extensions/actions/workflows/dotnet.yml/badge.svg)](https://github.com/bodde/Bodde.Json.Extensions/actions/workflows/dotnet.yml)
 [![Code coverage](https://img.shields.io/badge/code%20coverage-100%25-brightgreen)](https://github.com/bodde/Bodde.Json.Extensions/tree/main/Bodde.Json.Extensions.Test)
 
 This package contains lightweight extension methods for serializing and deserializing JSON using `System.Text.Json`.
 It targets .NET Standard 2.0 and supports configurable formatting, enum conversion, default value handling, and JSON files.
+
+## License
+
+Starting from version **2.0.0** , this project is licensed under the **[Hippocratic License 3.0](https://firstdonoharm.dev)**. Please see the [LICENSE](https://github.com/bodde/Bodde.Json.Extensions/blob/main/LICENSE) file for full details on permitted uses and ethical restrictions.
+
+### Previous Versions (MIT License)
+All releases up to version **1.0.0** remain permanently available under the **MIT License**. If you are currently using an older version and cannot comply with the updated license terms, you may continue to use, fork, and distribute those specific versions under the original MIT terms.
+
 
 
 ## Getting Started
